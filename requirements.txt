@@ -1,3 +1,4 @@
-transformers 
-py3Dmol 
+transformers
+torch
 accelerate
+py3Dmol
